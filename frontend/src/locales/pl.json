@@ -1,0 +1,41 @@
+{
+  "app_title": "Przegląd Organizacji GitHub",
+  "app_description": "Wprowadź nazwę organizacji GitHub, aby zobaczyć jej najpopularniejsze repozytoria, posortowane według gwiazdek lub daty aktualizacji.",
+  
+  "labels": {
+    "org": "Nazwa Organizacji GitHub",
+    "limit": "Limit repozytoriów (1-20)",
+    "sort": "Sortuj według",
+    "updated_at": "Zaktualizowano",
+    "error": "Błąd!",
+    "no_results": "Nie znaleziono wyników"
+  },
+  
+  "info": {
+    "no_results": "Spróbuj zmienić nazwę organizacji lub parametry wyszukiwania."
+  },
+  
+  "sort": {
+    "stars": "Gwiazdki",
+    "updated": "Daty aktualizacji"
+  },
+  
+  "repo": {
+    "no_description": "Brak dostępnego opisu."
+  },
+  
+  "button": {
+    "search": "Szukaj repozytoriów"
+  },
+  
+  "titles": {
+    "results": "Wyświetlono { count } repozytoriów dla { orgName }"
+  },
+  
+  "errors": {
+    "org_required": "Proszę wprowadzić nazwę organizacji, aby wyszukać.",
+    "api_unknown": "Nieznany błąd API. Kod statusu: { status }.",
+    "org_not_found": "Organizacja '{ orgName }' nie została znaleziona. Sprawdź pisownię.",
+    "backend_unreachable": "Błąd: Backend jest niedostępny. Sprawdź połączenie sieciowe lub dostępność API."
+  }
+}

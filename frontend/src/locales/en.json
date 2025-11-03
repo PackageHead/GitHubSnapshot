@@ -1,0 +1,41 @@
+{
+  "app_title": "GitHub Organization Snapshot",
+  "app_description": "Enter a GitHub organization name to view its top repositories, sorted by stars or updated date.",
+  
+  "labels": {
+    "org": "GitHub Organization Name",
+    "limit": "Repository Limit (1-20)",
+    "sort": "Sort By",
+    "updated_at": "Updated",
+    "error": "Error!",
+    "no_results": "No Results Found"
+  },
+  
+  "info": {
+    "no_results": "Try changing the organization name or search parameters."
+  },
+  
+  "sort": {
+    "stars": "Stars",
+    "updated": "Updated Date"
+  },
+  
+  "repo": {
+    "no_description": "No description available."
+  },
+  
+  "button": {
+    "search": "Search Repositories"
+  },
+  
+  "titles": {
+    "results": "Showing { count } repositories for { orgName }"
+  },
+  
+  "errors": {
+    "org_required": "Please enter an organization name to search.",
+    "api_unknown": "Unknown API error. Status code: { status }.",
+    "org_not_found": "Organization '{ orgName }' was not found. Please check the spelling.",
+    "backend_unreachable": "Error: Backend is unreachable. Check network connection or API availability."
+  }
+}
