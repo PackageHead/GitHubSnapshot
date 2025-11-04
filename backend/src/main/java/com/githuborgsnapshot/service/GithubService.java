@@ -53,7 +53,7 @@ public class GithubService {
         return result;
     }
     
-    private List<GithubRepoResponse> fetchFromGithub(String org) {
+    List<GithubRepoResponse> fetchFromGithub(String org) {
         return githubWebClient.get()
             .uri("/orgs/{org}/repos?per_page=100", org)
             .accept(MediaType.APPLICATION_JSON)
